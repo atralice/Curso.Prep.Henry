@@ -1,12 +1,7 @@
 // En estas primeras 6 preguntas, reemplaza `null` por la respuesta
 
 // Crea una variable "string", puede contener lo que quieras:
-<<<<<<< HEAD
 const nuevaString = "Hi, i'm Emmanuel";
-=======
-HEAD
-const nuevaString = "Hola esto es un string";
->>>>>>> a39c65f0b437b7c270dec0a4e92b4e08016a8800
 
 // Crea una variable numérica, puede ser cualquier número:
 const nuevoNum = 5;
@@ -22,7 +17,6 @@ const nuevaMultiplicacion = 10 * 4 === 40;
 
 // Resuelve el siguiente problema matemático:
 const nuevoModulo = 21 % 5 === 1;
-
 
 // En los próximos 22 problemas, deberás completar la función.
 // Todo tu código irá dentro de las llaves de la función.
@@ -43,6 +37,7 @@ function suma(x, y) {
   // "x" e "y" son números
   // Suma "x" e "y" juntos y devuelve el valor
   // Tu código:
+  return x + y;
 
 
 }
